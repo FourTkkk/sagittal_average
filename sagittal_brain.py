@@ -32,3 +32,6 @@ if __name__ == "__main__":
     arguments = parser.parse_args()
 
     run_averages(arguments.file_input, arguments.file_output)
+
+
+
