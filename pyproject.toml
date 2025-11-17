@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sagittal_average"
+version = "0.1.0"
+description = "Compute sagittal average from coronal brain slices"
+readme = "README.md"
+requires-python = ">=3.8"
+
+authors = [
+    { name = "Charlene Bultoc" }
+]
+
+[project.scripts]
+sagittal-average = "sagittal_average.cli:main"
