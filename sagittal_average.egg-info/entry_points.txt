@@ -1,2 +1,0 @@
-[console_scripts]
-sagittal-average = sagittal_average.cli:main
